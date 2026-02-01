@@ -1,5 +1,7 @@
 Player movement ✓
+
 Camera ✓
+
 Player attack ✓
 Player life ✓
 Enemie Follow Player
